@@ -27,7 +27,9 @@ This figure presents the design of the imaging and acquisition end for online de
 We are releasing the **Mandrel Surface Defect under Strong Industrial Interference (MSD-SII)** benchmark, the first industrial mandrel defect dataset collected under strong interference conditions.
 * **Complexity:** Includes severe defect-like interferences (e.g., water droplets, graphite contamination, oxide scale) to reflect real-world manufacturing challenges.
 
-🔗 **Dataset Download Link:** https://zenodo.org/records/22605606
+🔗 **Dataset Download Link:** 
+https://drive.google.com/file/d/1sw-GylMHFMpZgD5hljdP5D-Z0qyqGyT0/view?usp=sharing
+https://pan.quark.cn/s/a1e43a37c396?pwd=y71b （夸克网盘）
 
 ### Directory Structure
 After downloading the dataset, please organize it strictly according to the following structure:
