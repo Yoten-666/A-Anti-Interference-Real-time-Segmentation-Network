@@ -28,7 +28,7 @@ We are releasing the **Mandrel Surface Defect under Strong Industrial Interferen
 * **Complexity:** Includes severe defect-like interferences (e.g., water droplets, graphite contamination, oxide scale) to reflect real-world manufacturing challenges.
 
 🔗 **Dataset Download Link:** 
-https://drive.google.com/file/d/1sw-GylMHFMpZgD5hljdP5D-Z0qyqGyT0/view?usp=sharing
+https://drive.google.com/file/d/1sw-GylMHFMpZgD5hljdP5D-Z0qyqGyT0/view?usp=sharing (Google Drive)
 https://pan.quark.cn/s/a1e43a37c396?pwd=y71b （夸克网盘）
 
 ### Directory Structure
